@@ -1,5 +1,3 @@
-# Colore
-
 ## What is Colore?
 
 Colore, originally coined as a contraction of Context Logic Render, is a configuration-driven multi-environment multi-controller event/routing engine and pattern.
