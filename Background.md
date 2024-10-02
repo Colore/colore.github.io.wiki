@@ -7,9 +7,9 @@
 -   In the case of a Flash client, using Flash-remoting to communicate, this would be a specific Remote Call; a request from a webbrowser could in essence be considered to be the same request, but with added visual rendering.
 -   A uniform way of specifying a request needed to be specified.
 -   A uniform way was needed to describe sets of shared logic used in different sets.
-    -   I.e. /showreservations and /makereservation could both required user authentication.
+    -   I.e. /showreservations and /makereservation could both require user authentication.
 -   Any input type dependent logic had to dynamically be executed based on the initial inspection of the request.
--   Colore was therefor inspired/based on the principle of Digital Signal Processors.
+-   Because of that, the underlying design of Colore was inspired/based on the principles of Digital Signal Processors.
 
 ## Solution
 
