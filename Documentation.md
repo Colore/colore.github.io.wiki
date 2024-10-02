@@ -1,5 +1,5 @@
 ## Documentation
 
-* [[Background]]
-* [[Specification]]
-* [[Implementations]]
+-   [[Background]]
+-   [[Specification]]
+-   [[Implementations]]
